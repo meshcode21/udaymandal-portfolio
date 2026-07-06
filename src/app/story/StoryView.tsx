@@ -129,7 +129,7 @@ export default function StoryView() {
                   key={idx}
                   className="p-5 border border-outline-variant/15 rounded bg-surface-dim hover:border-primary/20 transition-all duration-300"
                 >
-                  <span className="font-mono text-xs text-primary font-bold block mb-2">0{idx + 1} //</span>
+                  <span className="font-mono text-xs text-primary font-bold block mb-2">0{idx + 1}</span>
                   <h4 className="font-display text-sm text-on-surface tracking-wider mb-2 uppercase">{phil.title}</h4>
                   <p className="font-sans text-[11px] text-on-surface-variant leading-relaxed font-light">
                     {phil.description}

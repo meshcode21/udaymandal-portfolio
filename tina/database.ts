@@ -15,9 +15,9 @@ export default isLocal
   : createDatabase({
       gitProvider: new GitHubProvider({
           branch,
-          owner: process.env.GITHUB_OWNER,
-          repo: process.env.GITHUB_REPO,
-          token: process.env.GITHUB_PERSONAL_ACCESS_TOKEN,
+          owner: process.env.GITHUB_OWNER ?? "meshcode21",
+          repo: process.env.GITHUB_REPO ?? "udaymandal-poerfolio",
+          token: process.env.GITHUB_PERSONAL_ACCESS_TOKEN ?? "thisistoken",
         }),
       databaseAdapter: new RedisLevel({
         redis: {
@@ -25,6 +25,6 @@ export default isLocal
           token: process.env.KV_REST_API_TOKEN || 'example_token',
         },
         debug: process.env.DEBUG === 'true' || false,
-      }),
+      }) as any,
       namespace: branch,
     })

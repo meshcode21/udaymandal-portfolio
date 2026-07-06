@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, X, Inbox } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 
 export default function TopNavBar() {

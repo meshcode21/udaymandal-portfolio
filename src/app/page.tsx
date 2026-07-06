@@ -15,7 +15,7 @@ export default function Home() {
             The Julian Vance Studio Philosophy
           </span>
           <p className="font-display text-2xl sm:text-3xl text-on-surface leading-snug font-light">
-            "Legacy is not what we leave behind, but the timeless frames we choose to keep alive."
+            &quot;Legacy is not what we leave behind, but the timeless frames we choose to keep alive.&quot;
           </p>
           <div className="w-12 h-px bg-outline-variant/55 mx-auto" />
           <p className="font-sans text-xs text-on-surface-variant max-w-lg mx-auto leading-relaxed tracking-wider font-light">

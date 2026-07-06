@@ -10,10 +10,10 @@ import { Play, MapPin, X, ChevronLeft, ChevronRight, Eye } from 'lucide-react';
 function ArchivesViewInner() {
   const router = useRouter();
   const pathname = usePathname();
-  const searchParams = useSearchParams();
+  const [searchParams, setSearchParams] = useState('motion');
 
   // Sub-tab now lives in the URL: /archives?type=motion or ?type=stills
-  const subTab = (searchParams.get('type') === 'stills' ? 'stills' : 'motion') as 'motion' | 'stills';
+  const subTab = (searchParams === 'stills' ? 'stills' : 'motion') as 'motion' | 'stills';
 
   const setSubTab = (tab: 'motion' | 'stills') => {
     const params = new URLSearchParams(searchParams.toString());
@@ -72,9 +72,8 @@ function ArchivesViewInner() {
         <div className="pt-10 flex justify-center items-center space-x-12">
           <button
             onClick={() => setSubTab('motion')}
-            className={`font-sans text-xs uppercase tracking-[0.35em] transition-all pb-2 relative cursor-pointer ${
-              subTab === 'motion' ? 'text-primary font-bold' : 'text-on-surface-variant hover:text-on-surface'
-            }`}
+            className={`font-sans text-xs uppercase tracking-[0.35em] transition-all pb-2 relative cursor-pointer ${subTab === 'motion' ? 'text-primary font-bold' : 'text-on-surface-variant hover:text-on-surface'
+              }`}
           >
             [ Motion ]
             {subTab === 'motion' && (
@@ -84,9 +83,8 @@ function ArchivesViewInner() {
 
           <button
             onClick={() => setSubTab('stills')}
-            className={`font-sans text-xs uppercase tracking-[0.35em] transition-all pb-2 relative cursor-pointer ${
-              subTab === 'stills' ? 'text-primary font-bold' : 'text-on-surface-variant hover:text-on-surface'
-            }`}
+            className={`font-sans text-xs uppercase tracking-[0.35em] transition-all pb-2 relative cursor-pointer ${subTab === 'stills' ? 'text-primary font-bold' : 'text-on-surface-variant hover:text-on-surface'
+              }`}
           >
             [ Stills ]
             {subTab === 'stills' && (

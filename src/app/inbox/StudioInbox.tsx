@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useTransition } from 'react';
 import { Inquiry } from '@/types';
-import { Mail, Calendar, MapPin, Clock, FileText, Archive, Trash2, Edit, Save } from 'lucide-react';
+import { Calendar, MapPin, Clock, FileText, Archive, Trash2, Edit, Save } from 'lucide-react';
 import { updateInquiry, deleteInquiry } from './actions';
 
 interface StudioInboxProps {
